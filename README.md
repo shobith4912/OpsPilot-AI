@@ -183,8 +183,3 @@ B.Tech Computer Science (Data Science)
 
 Vellore Institute of Technology
 
-
-
-# 📄 License
-
-This project was developed for educational and demonstration purposes.
